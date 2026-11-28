@@ -1352,7 +1352,7 @@ allActions.push(actionDoc({ name: 'Drag', actionType: 'action', actionCount: 1,
 
 allActions.push(actionDoc({ name: 'Running Mount', actionType: 'action', actionCount: 1,
   traits: ['move'],
-  description: '<p>Your mount has mastered a trick of picking you or your allies up without help by sliding its head underneath of the target, or some other feat that is appropriate to the animal companion\'s anatomy. Your companion Strides and must end their movement adjacent to the target. The target may then Mount your animal companion immediately as a free action. Your companion Strides again.</p>',
+  description: '<p>Your mount has mastered a trick of picking you or your allies up without help by sliding its head underneath the target, or some other feat that is appropriate to the animal companion\'s anatomy. Your companion Strides and must end their movement adjacent to the target. The target may then Mount your animal companion immediately as a free action. Your companion Strides again.</p>',
 }));
 
 // ============================================================
