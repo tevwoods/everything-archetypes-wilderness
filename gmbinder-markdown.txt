@@ -176,7 +176,7 @@ With that in mind, we chose the following archetypes to expand upon in this supp
 
 Some of these archetypes could potentially have a ton of crossover in what they can do because their themes are very similar in places.  The last thing we want to do is wash out their uniqueness by mixing and matching feats across these different archetypes, even though in some cases they already share a number of feats. In order to avoid that crossover, we set about carving out a unique niche for each archetype. 
 
-You'll find more description of the niches that we chose and why we chose them at the start of each expanded archetype, but let's use Animal Trainer as a example to explain our reasoning. On the surface, the Animal Trainer is like any other archetype that grants an animal companion such as Beastmaster or Cavalier. Rather than simply grant the archetype generic animal companion feats, we looked for what it was that really made the Animal Trainer stand out. 
+You'll find more description of the niches that we chose and why we chose them at the start of each expanded archetype, but let's use Animal Trainer as an example to explain our reasoning. On the surface, the Animal Trainer is like any other archetype that grants an animal companion such as Beastmaster or Cavalier. Rather than simply grant the archetype generic animal companion feats, we looked for what it was that really made the Animal Trainer stand out.
 
 Because the animal companion becomes trained in Performance instead of one of their normal skills, and because the Animal Trainer has access to a powerful improvement to Commanding an Animal with Insistent Command, we thought it would be a fantastic niche for the Animal Trainer to focus around teaching their animal companion special "tricks." It's clear from the much slower progression of the Animal Trainer's companion (mature at 6th level and nimble/savage at 12th level, as opposed to mature at 4th level and incredible at 8th level for the Beastmaster) that this companion isn't necessarily meant to be a combat-oriented sidekick, though it can still be helpful in that realm. Because of that we wanted to focus in on providing more supportive aspects with the companion's new tricks.
 
@@ -203,7 +203,7 @@ Pathbuilder is a popular Pathfinder character creation tool that has full suppor
 
 We have put together a Custom Pack that includes all of the content from Everything Archetypes: Wilderness and is compatible with Pathbuilder2e. You can download this pack from:
 
-<strong>https://everything4everybody.com/everything-archetypes-wilderness/pathbuilder-pack.json</strong>
+<strong>https://github.com/tevwoods/everything-archetypes-wilderness/releases/latest/download/pathbuilder-pack.json</strong>
 
 <br>
 
@@ -658,7 +658,7 @@ But there are a great many trees that are very intelligent and possess their own
 <div class="wide">
 
 <p class="wide">
-The abilities that a Treespeaker needs to have, and the amount of influence they inherently wield means that it makes sense for the Treespeaker dedication to be a 6th-level feat, but we still want players to be able to dive right into their character's journey as a Treespeaker if they so desire. The Called Speaker archetype lets players pick up some of the powers of a Treespeaker, and gives access to feats that add a mechanical flair to their progress becoming a full-fledged Treespeaker. These feats also contribute to the character's mechanical narrative that hints at why the character has not yet answered the Call to become a Treespeaker.
+The abilities that a Treespeaker needs to have and the amount of influence they inherently wield mean that it makes sense for the Treespeaker dedication to be a 6th-level feat, but we still want players to be able to dive right into their character's journey as a Treespeaker if they so desire. The Called Speaker archetype lets players pick up some of the powers of a Treespeaker and gives access to feats that add a mechanical flair to their progress becoming a full-fledged Treespeaker. These feats also contribute to the character's mechanical narrative that hints at why the character has not yet answered the Call to become a Treespeaker.
 </p>
 
 <div style="margin-top: 35px;"></div>
@@ -947,7 +947,7 @@ Your animal companion gains the following activity, which it can use when you Co
 
 <div class="ability-box">
 <span class="ability-box-name">Keep Away</span> 
-{2A} <span class="rule req">You animal companion is adjacent to you;</span> <span class="rule effect"></span>
+{2A} <span class="rule req">Your animal companion is adjacent to you;</span> <span class="rule effect"></span>
 Your animal companion takes a defensive posture next to you, actively deflecting and disrupting incoming attacks. You gain a +2 circumstance bonus to AC for 1 round. You lose this benefit if you are not adjacent to your animal companion at any time during this effect.
 </div>
 </div><br>
@@ -1117,7 +1117,7 @@ Your animal companion gains the following activity, which it can use when you su
 
 <div class="ability-box">
 <span class="ability-box-name">Running Mount</span> (move) {1A} <span class="rule targets">a willing creature within the range of one Stride;</span> <span class="rule effect"></span>
- Your mount has mastered a trick of picking you or your allies up without help by sliding its head underneath of the target, or some other feat that is appropriate to the animal companion's anatomy. Your companion Strides and must end their movement adjacent to the target. The target may then Mount your animal companion immediately as a free action. Your companion Strides again. 
+ Your mount has mastered a trick of picking you or your allies up without help by sliding its head underneath the target, or some other feat that is appropriate to the animal companion's anatomy. Your companion Strides and must end their movement adjacent to the target. The target may then Mount your animal companion immediately as a free action. Your companion Strides again.
 
 </div>
 </div><br>
@@ -1312,7 +1312,7 @@ After tripping or grabbing your target it's simple enough to tie them up for mor
 
 \pagebreakNum
 
-<div class="rule"> normal. Regardless of the outcome, the length of rope that satisfied the requirements of this action is now in the target's square: either restraining them or laying on the ground next to them.
+<div class="rule"> normal. Regardless of the outcome, the length of rope that satisfied the requirements of this action is now in the target's square: either restraining them or lying on the ground next to them.
 </div><br>
 
 #### Net Gun Specialist <div class="label">FEAT 12</div>
@@ -1362,7 +1362,7 @@ You are adept at getting the attention of a group of people and getting them to 
 <div class="rule prereq">Bounty Hunter Dedication</div>
 </div>
 <div class="rule">
-Your line of work often requires disabling opponents, and you have become a master of techniques that simplify that process. You Strike a creature. On a success, the target must attempt a Fortitude save against your class DC or spell DC, whichever is higher. Regardless of the outcome, the target is immune to your Pressure-Point Strike for 24 hours. If the target falls unconscious as a result of the save, they fall prone, release what they're holding, and cannot attempt to make Perception checks to wake up until the duration ends. They also cannot be woken from nudging or shaking.
+Your line of work often requires disabling opponents, and you have become a master of techniques that simplify that process. You Strike a creature. On a success, the target must attempt a Fortitude save against your class DC or spell DC, whichever is higher. Regardless of the outcome, the target is immune to your Pressure-Point Strike for 24 hours. If the target falls unconscious as a result of the save, they fall prone, release what they're holding, and cannot attempt to make Perception checks to wake up until the duration ends. They also cannot be woken by nudging or shaking.
 
 <div style="margin-top: 1em;"></div>
 
@@ -1475,7 +1475,7 @@ Because of the fact that you cannot declare yourself to be the hero of Spin Tale
 <div class="rule prereq">Folklorist Dedication; trained in Society</div>
 </div>
 <div class="rule">
-As the primary person responsible for carrying on your culture's oral history, you have mastered quickly exchanging tales and stories to preserve the history of your people. When you spend 1 minute or more in conversation with a person who belongs to a particular town or group of people, you may attempt a Society check against the standard DC for your level as you exchange the tales from your respective areas or groups. On a success, you become trained in the Lore of that town or group of people for 24 hours. For example you might gain Whispering Way Lore if you use this ability when conversing with a cultist of the Whispering Way. The Lore you learn from this should always be a specific Lore, and the DC for any checks made with it should be adjusted accordingly. If you are master in Society, you become expert in the new Lore instead of trained.
+As the primary person responsible for carrying on your culture's oral history, you have mastered quickly exchanging tales and stories to preserve the history of your people. When you spend 1 minute or more in conversation with a person who belongs to a particular town or group of people, you may attempt a Society check against the standard DC for your level as you exchange the tales from your respective areas or groups. On a success, you become trained in the Lore of that town or group of people for 24 hours. For example, you might gain Whispering Way Lore if you use this ability when conversing with a cultist of the Whispering Way. The Lore you learn from this should always be a specific Lore, and the DC for any checks made with it should be adjusted accordingly. If you are a master in Society, you become expert in the new Lore instead of trained.
 </div><br>
 
 #### Recall Tale {1A} <div class="label">FEAT 4</div>
@@ -1526,7 +1526,7 @@ The illusions that spring up as you spin your tale are far from harmless, servin
 <div class="rule req">You have used Spin Tale and its effect is still active.</div>
 </div>
 <div class="rule">
-A great story doesn't just have a hero and a villain, it also has someone that challenges the hero's journey and highlights their heroic qualities: the foil. The foil can be a friend of the hero who unintentionally makes their task more challenging, or it can be a rival. Choose a creature within 60 feet. If the target is an enemy, the hero gains the same benefits against the foil that he gains against the villain. If the target is an ally, the hero gains a +1 status bonus on checks to Aid the target, and each time the target takes damage, reduce that damage by 5 and the hero takes 5 damage. This damage cannot be reduced in any way. If you are master in Performance, increase the damage transferred to 10. If you are legendary, increase it to 15. This effect remains active as long as the effect of Spin Tale is active.
+A great story doesn't just have a hero and a villain; it also has someone who challenges the hero's journey and highlights their heroic qualities: the foil. The foil can be a friend of the hero who unintentionally makes their task more challenging, or it can be a rival. Choose a creature within 60 feet. If the target is an enemy, the hero gains the same benefits against the foil that they gain against the villain. If the target is an ally, the hero gains a +1 status bonus on checks to Aid the target, and each time the target takes damage, reduce that damage by 5 and the hero takes 5 damage. This damage cannot be reduced in any way. If you are a master in Performance, increase the damage transferred to 10. If you are legendary, increase it to 15. This effect remains active as long as the effect of Spin Tale is active.
 </div><br>
 
 
@@ -1629,7 +1629,7 @@ If you have Establish Foil, you may now target an enemy who is already a villain
 <div class="rule">
 As the story enters the third act, the folklorist describes the final confrontation between the hero and the villain, with the hero bringing all of their energy to bear, including the help of their allies. The villain must attempt a Will save against your Performance DC.
 
-<div class="r4 line-break-above">The villain is unaffected</div>
+<div class="r4 line-break-above">The villain is unaffected.</div>
 <div class="r3">The villain is off-guard for 1 round.</div>
 <div class="r2">As success, and the status bonus from Spin Tale increases to +2 as long as your tale continues.</div>
 <div class="r1">As failure, and the villain gains weakness to the damage type of the hero's primary weapon equal to half your level. If the hero does not typically use a weapon, choose between bludgeoning, piercing, or slashing.</div>
@@ -1875,7 +1875,7 @@ Once per round on subsequent rounds when you successfully hit your marked prey y
 <div class="rule prereq">Game Hunter Dedication, It's All Game</div>
 </div>
 <div class="rule">
-You can catch the trail of any creature, whether there is a trail or not. You may Track any creature on the same plane, no matter the distance, by declaring their name or describing them. For example you might Track "the nearest bear," or "Bendrion Pelonius," or "the creature who destroyed this village". You do not need tracks or physical phemonema to follow, you just sense their direction intuitively. As normal you may Hunt Prey on any creature you are Tracking in exploration, including those you are able to track with this feat.
+You can catch the trail of any creature, whether there is a trail or not. You may Track any creature on the same plane, no matter the distance, by declaring their name or describing them. For example, you might Track "the nearest bear," "Bendrion Pelonius," or "the creature who destroyed this village." You do not need tracks or physical phenomena to follow; you just sense their direction intuitively. As normal, you may Hunt Prey on any creature you are Tracking in exploration, including those you are able to track with this feat.
 </div><br>
 
 ###### Level 18
@@ -1962,7 +1962,7 @@ You can apply your natural medicines even in the midst of combat. Attempt a Natu
 <div class="rule prereq">Herbalist Dedication</div>
 </div>
 <div class="rule">
-Adventuring is often stressful and it can be difficult to rest easy. You can brew an herbal tea that contains a mix of soothing and relaxing ingredients that ensure you and your allies get a good rest before making your daily preparations. Each time you and up to 5 allies rest and make your daily preparations, you each receive temporary Hit Points equal to half your level. These temporary Hit Points last until your next daily preparations. If you're master in Nature, you each receive temporary Hit Points equal to your level instead.
+Adventuring is often stressful and it can be difficult to rest easy. You can brew an herbal tea that contains a mix of soothing and relaxing ingredients that ensure you and your allies get a good rest before making your daily preparations. Each time you and up to 5 allies rest and make your daily preparations, you each receive temporary Hit Points equal to half your level. These temporary Hit Points last until your next daily preparations. If you're a master in Nature, you each receive temporary Hit Points equal to your level instead.
 </div><br>
 
 ###### Level 8
@@ -1977,7 +1977,7 @@ Adventuring is often stressful and it can be difficult to rest easy. You can bre
 <div class="rule targets">an adjacent ally</div>
 </div>
 <div class="rule">
-You can put together of small bundle of herbs that enhance concentration and stave off the effects of weariness for an ally to chew on. You expend 1 batch of infused reagents. For 1 hour the target's fatigued condition and its effects are suppressed. After the hour has passed, if the source of the fatigue is still present, the target is affected by the condition as normal. During this hour the target also gains a +1 status bonus to Acrobatics, Athletics, and Perception checks.
+You can put together a small bundle of herbs that enhance concentration and stave off the effects of weariness for an ally to chew on. You expend 1 batch of infused reagents. For 1 hour the target's fatigued condition and its effects are suppressed. After the hour has passed, if the source of the fatigue is still present, the target is affected by the condition as normal. During this hour the target also gains a +1 status bonus to Acrobatics, Athletics, and Perception checks.
 
 </div><br>
 
@@ -2033,7 +2033,7 @@ Over time you get to know your frequent patients better and are able to personal
 <div class="rule prereq">Herbalist Dedication</div>
 </div>
 <div class="rule">
-When you create an herbal elixir, you can prepare it as a vapor bomb instead. When you Craft an item with the elixir trait using infused reagents, you may prepare it as a vapor bomb instead. A vapor bomb loses the elixir and ingested trait and gains the inhaled trait. A vapor bomb can be activated and thrown by Interacting with one hand. The vapor bomb creates a 10-foot burst within 20 feet. Each creature within the burst receives the effect of the herbal elixir. If the elixir has a variable numerical effect, such as the amount of healing granted by an Elixir of Life, each creature in the burst receives half the normal benefit from the variable effect.
+When you Craft an item with the elixir trait using infused reagents, you may prepare it as a vapor bomb instead. A vapor bomb loses the elixir and ingested trait and gains the inhaled trait. A vapor bomb can be activated and thrown by Interacting with one hand. The vapor bomb creates a 10-foot burst within 20 feet. Each creature within the burst receives the effect of the herbal elixir. If the elixir has a variable numerical effect, such as the amount of healing granted by an Elixir of Life, each creature in the burst receives half the normal benefit from the variable effect.
 </div><br>
 
 
@@ -2111,7 +2111,7 @@ You have mastered a combination of herbs that restores someone to perfect health
 <p class="wide">
 The Horizon Walker archetype is about becoming the absolute master over a type of wilderness of your choosing. Finding safe paths through your favored terrain and guiding your allies through that same terrain is the core concept of the archetype. 
 
-Inherently since this archetype focuses on travel through extreme terrains, there is an emphasis on non-combat feats and abilities. This puts the Horizon Walker into a fairly narrow niche: when you're traveling through the rougher parts of your favored terrain, your abilities can be quite useful, however most campaigns don't have much emphasis on these types of difficulties. 
+Inherently since this archetype focuses on travel through extreme terrains, there is an emphasis on non-combat feats and abilities. This puts the Horizon Walker into a fairly narrow niche: when you're traveling through the rougher parts of your favored terrain, your abilities can be quite useful; however, most campaigns don't have much emphasis on these types of difficulties.
 
 This means the Horizon Walker is a binary choice: if the campaign has a lot of environmental hazards in a specific type of terrain, then Horizon Walker is incredibly powerful, likely single-handedly bypassing many of the challenges of those parts of the campaign. If the campaign does not feature that kind of situation often or at all, then the Horizon Walker is relegated to a more flavor-based choice, and adds very little to the character's potential in terms of mechanics.
 
@@ -2149,7 +2149,7 @@ Your knowledge of your favored terrain allows you to assemble devastating hazard
 <div class="rule trigger">Your ally attempts a skill check to move, a saving throw against a hazard, or is entering non-magical difficult terrain.</div>
 </div>
 <div class="rule">
-You quickly point out a hazard or a better way to navigate. For the rest of their turn, your ally gains a +2 circumstance bonus to skill checks to move within your favored terrain, such as an Acrobatics check to Balance or a Stealth check to Sneak. They gain a +2 circumstance bonus on saving throws against hazards (including the triggering hazard, and they can ignore the effects of non-magical difficult terrain. This action gains the auditory or visual trait based on how you convey the information to your ally.
+You quickly point out a hazard or a better way to navigate. For the rest of their turn, your ally gains a +2 circumstance bonus to skill checks to move within your favored terrain, such as an Acrobatics check to Balance or a Stealth check to Sneak. They gain a +2 circumstance bonus on saving throws against hazards (including the triggering hazard), and they can ignore the effects of non-magical difficult terrain. This action gains the auditory or visual trait based on how you convey the information to your ally.
 </div><br> 
 
 #### Versatile Horizons <div class="label">FEAT 4</div>
@@ -2254,13 +2254,13 @@ Some of the greatest horizon walkers learn the mysteries of the planes, and mast
 <li class="rule"><b>Astral Plane</b> You can cast <i>translocate</i> once per day as an innate primal spell.</li>
 <li class="rule"><b>Ethereal Plane</b> Once per day as a reaction when you are hit by an attack, you may shift into the ethereal plane momentarily; the attack misses you instead, or becomes a regular hit if it would have been a critical hit. If you are in the ethereal plane already, you shift to the material plane instead.</li>
 <li class="rule"><b>Plane of Air</b> You can cast <i>fly</i> once per day as an innate primal spell.</li>
-<li class="rule"><b>Plane of Earth</b> You gain imprecise tremorsense with a range of 30-feet.</li>
+<li class="rule"><b>Plane of Earth</b> You gain imprecise tremorsense with a range of 30 feet.</li>
 <li class="rule"><b>Plane of Fire</b> You gain fire resistance equal to your level.</li>
 <li class="rule"><b>Plane of Water</b> You gain the ability to breathe underwater.</li>
 <li class="rule"><b>Netherworld</b> You can cast <i>invisibility</i> as a 4th-rank innate primal spell once per day.</li>
 </ul>
 
-<div class="rule"><b>Special</b> Because this feat requires the character to have spent 30 days on the plane that they will choose for this ability, it may be inconvenient to work into certain campaigns. At the discretion of the GM, the horizon walker may take 30 days of downtime and spend 1,000 gp to pay for the necessary castings of <i>interplanar teleport</i> and other accomodations required to visit the chosen plane. After this downtime is complete, they qualify to take this feat.</div>
+<div class="rule"><b>Special</b> Because this feat requires the character to have spent 30 days on the plane that they will choose for this ability, it may be inconvenient to work into certain campaigns. At the discretion of the GM, the horizon walker may take 30 days of downtime and spend 1,000 gp to pay for the necessary castings of <i>interplanar teleport</i> and other accommodations required to visit the chosen plane. After this downtime is complete, they qualify to take this feat.</div>
 
 </div><br>
 
@@ -2308,7 +2308,7 @@ You have traveled to one of the outer planes of existence; you have adapted to t
 
 </ul>
 
-<div class="rule"><b>Special</b> You may choose this feat more than once. Each time you do, you must select a different outer plane. If you gain the ability to deal different types of damage from this feat, you choose which type of extra damage you will deal each time you make a Strike. Because this feat requires the character to have spent 30 days on the plane that they will choose for this ability, it may be inconvenient to work into certain campaigns. At the discretion of the GM, the horizon walker may take 30 days of downtime and spend 1,000 gp to pay for the necessary castings of <i>interplanar teleport</i> and other accomodations required to visit the chosen plane. After this downtime is complete, they qualify to take this feat.</div>
+<div class="rule"><b>Special</b> You may choose this feat more than once. Each time you do, you must select a different outer plane. If you gain the ability to deal different types of damage from this feat, you choose which type of extra damage you will deal each time you make a Strike. Because this feat requires the character to have spent 30 days on the plane that they will choose for this ability, it may be inconvenient to work into certain campaigns. At the discretion of the GM, the horizon walker may take 30 days of downtime and spend 1,000 gp to pay for the necessary castings of <i>interplanar teleport</i> and other accommodations required to visit the chosen plane. After this downtime is complete, they qualify to take this feat.</div>
 
 </div><br>
 
@@ -2476,7 +2476,7 @@ You make a single attack from hiding and immediately hide again, staying on the 
 <div class="rule prereq">Scout Dedication</div>
 </div>
 <div class="rule">
-When you spot an enemy, you make note of details that you can report back to your allies; even if you don't know about the target, they may. When you see a creature you may retain specific information about their appearance for 10 minutes. During that time, you may relay this information to your allies. After hearing about the creature, your allies can attempt to Recall Knowledge about the creature as though they were seeing it themselves. If you are an expert in Perception, they gain a +1 circumstance bonus to this check. If you are master the bonus is +2, and if you are legendary it is +3. If you choose to retain specific information about another creature during this time, you forget important details about the first and cannot accurately explain it until you've seen it again.
+When you spot an enemy, you make note of details that you can report back to your allies; even if you don't know about the target, they may. When you see a creature you may retain specific information about their appearance for 10 minutes. During that time, you may relay this information to your allies. After hearing about the creature, your allies can attempt to Recall Knowledge about the creature as though they were seeing it themselves. If you are an expert in Perception, they gain a +1 circumstance bonus to this check. If you are a master, the bonus is +2, and if you are legendary it is +3. If you choose to retain specific information about another creature during this time, you forget important details about the first and cannot accurately explain it until you've seen it again.
 </div><br>
 
 
@@ -2615,7 +2615,7 @@ Your diligent practice has honed your senses beyond what you would normally be c
 <div class="rule">
 You have mastered a magical trick of vanishing completely when you need it the most. You can cast <i>disappearance</i> once per day as an innate occult spell. 
 
-You may use this casting of <i>disappearance</i> as a reaction instead of its normal cast time with any the following triggers: you fail your Sneak check as part of Beleaguering Attack; you roll initiative and would gain the status bonus from Spotted!; or you hit both of the Strikes of a Demoralizing Volley. You may only use this reaction once per day, even if you gain additional castings of <i>disappearance</i> from other sources.
+You may use this casting of <i>disappearance</i> as a reaction instead of its normal cast time with any of the following triggers: you fail your Sneak check as part of Beleaguering Attack; you roll initiative and would gain the status bonus from Spotted!; or you hit both of the Strikes of a Demoralizing Volley. You may only use this reaction once per day, even if you gain additional castings of <i>disappearance</i> from other sources.
 </div><br>
 
 
@@ -2628,7 +2628,7 @@ You may use this casting of <i>disappearance</i> as a reaction instead of its no
 ## Weapons
 
 <p>
-<b>Net gun</b> The net gun is powered by black powder charges to launch a folded net with weighted ends at an enemy to entangle them. The net is attached to two lead ropes that anchor back to the firearm. Once a net is fired, you can quickly grab these lead ropes with one hand and use them to keep the target grappled.  Packing and loading the net is a difficult and time-consuming task, so net guns are often only fired once in a given engagement, though it is said that some people have mastered the art of reloading them quickly. Ammunition for a net gun is a pre-packed net charge that costs 1gp each. However, you may recover any spent charges as a 10 minute activity to repair and repack the nets.
+<b>Net gun</b> The net gun is powered by black powder charges to launch a folded net with weighted ends at an enemy to entangle them. The net is attached to two lead ropes that anchor back to the firearm. Once a net is fired, you can quickly grab these lead ropes with one hand and use them to keep the target grappled. Packing and loading the net is a difficult and time-consuming task, so net guns are often only fired once in a given engagement, though it is said that some people have mastered the art of reloading them quickly. Ammunition for a net gun is a pre-packed net charge that costs 1 gp each. However, you may recover any spent charges as a 10-minute activity to repair and repack the nets.
 </p>
 
 <p>
@@ -2770,7 +2770,7 @@ You may use this casting of <i>disappearance</i> as a reaction instead of its no
 <span class="rule duration">1 minute</span>
 </div></div>
 <div class="box">
-<div class="rule">You crumble a small piece of bark in your hand and transform one or both of your arms into massive branches or trunks. One or both of your hands takes the shape of a thick trunk that can be used to make unarmed attacks. This attack deals 1d8 bludgeoning damage, has the grapple and sweep traits, and is in the club group. Small roots extend from the end of the trunk and allow you to Interact with objects, but you cannot wield a weapon in this hand. Instead of the normal critical specialization effect, if you roll a critical success on an attack with <i>arboreal arms</i> the small roots at the end of the trunk extend out and wrap around some part of your foe's body; you may make a Grapple attempt as a free action. This Grapple attempt doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Grapple check. This unarmed attack is a valid target for <i>shillelagh</i>.</div>
+<div class="rule">You crumble a small piece of bark in your hand and transform one or both of your arms into massive branches or trunks. One or both of your hands take the shape of a thick trunk that can be used to make unarmed attacks. This attack deals 1d8 bludgeoning damage, has the grapple and sweep traits, and is in the club group. Small roots extend from the end of the trunk and allow you to Interact with objects, but you cannot wield a weapon in this hand. Instead of the normal critical specialization effect, if you roll a critical success on an attack with <i>arboreal arms</i> the small roots at the end of the trunk extend out and wrap around some part of your foe's body; you may make a Grapple attempt as a free action. This Grapple attempt doesn't count toward your multiple attack penalty, and your multiple attack penalty doesn't apply to this Grapple check. This unarmed attack is a valid target for <i>shillelagh</i>.</div>
 </div>
 <div class="rule heightened6">The duration increases to 10 minutes and you can Dismiss the spell to end its duration early.</div>
 
