@@ -203,7 +203,7 @@ Pathbuilder is a popular Pathfinder character creation tool that has full suppor
 
 We have put together a Custom Pack that includes all of the content from Everything Archetypes: Wilderness and is compatible with Pathbuilder2e. You can download this pack from:
 
-<strong>https://everything4everybody.com/everything-archetypes-wilderness/pathbuilder-pack.json</strong>
+<strong>https://github.com/tevwoods/everything-archetypes-wilderness/releases/latest/download/pathbuilder-pack.json</strong>
 
 <br>
 
